@@ -1,0 +1,29 @@
+### Listar conteúdos
+GET http://localhost:8080/conteudos
+
+### Buscar por id (menor que 100)
+GET http://localhost:8080/conteudos/50
+
+### Buscar por id (maior ou igual a 100)
+GET http://localhost:8080/conteudos/105
+
+### Cadastrar conteúdo
+POST http://localhost:8080/conteudos
+Content-Type: application/json
+
+{
+    "id": 1,
+    "titulo": "Vingadores"
+}
+
+### Atualizar conteúdo
+PUT http://localhost:8080/conteudos/50
+Content-Type: application/json
+
+{
+    "id": 1,
+    "titulo": "Vingadores - A origem"
+}
+
+### Excluir conteúdo
+DELETE http://localhost:8080/conteudos/1
