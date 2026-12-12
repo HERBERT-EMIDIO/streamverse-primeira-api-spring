@@ -14,8 +14,11 @@ Esta pasta explica, em linguagem simples, como versionar o projeto e trabalhar c
 | Item | Valor |
 |------|--------|
 | Conta | `HERBERT-EMIDIO` |
-| Nome sugerido | `streamverse-primeira-api-spring` |
-| Pasta local | `projetos_spring` (código em `streamverse/` + estudos em `cursor/`) |
+| Nome | `streamverse-primeira-api-spring` |
+| Visibilidade | público |
+| Pasta local | `Api_Spring_youtube` (código em `projetos_spring/streamverse/` + estudos em `projetos_spring/cursor/`) |
 
-Link (depois de criar):  
+**Link do repositório:**  
 https://github.com/HERBERT-EMIDIO/streamverse-primeira-api-spring
+
+Remoto antigo (aula YouTube), se ainda existir: `youtube` → `api-spring-youtube`
