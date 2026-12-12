@@ -18,6 +18,7 @@ Leia na ordem. Cada pasta é uma etapa:
 | [04-praticar](04-praticar/) | Como rodar, testar e exercícios |
 | [05-acompanhar-curso](05-acompanhar-curso/) | Onde você está vs. o Dia 1 da live |
 | [06-git](06-git/) | Git, GitHub e como versionar o projeto |
+| [07-resumo-dia-01](07-resumo-dia-01/) | Resumo + mapa mental do Dia 1 (antes do Dia 2) |
 
 ---
 
