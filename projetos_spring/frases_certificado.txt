@@ -1,0 +1,34 @@
+# Frases do certificado — Primeira API Spring (Academia dos Devs)
+# Preencha com a palavra/frase liberada em cada live (chat, WhatsApp ou encerramento).
+
+DIA 1 (08/12):
+(ainda não tenho a frase oficial — cole aqui quando tiver)
+
+DIA 2 (09/12):
+(ainda não tenho a frase oficial — cole aqui quando tiver)
+
+DIA 3 (10/12):
+(ainda não tenho a frase oficial — cole aqui quando tiver)
+
+# ---------------------------------------------------------------
+# Frases-chave de ESTUDO (resumo do que cada dia ensinou)
+# (não são as frases do certificado; servem para revisar)
+
+DIA 1 — A API
+- API = localhost + recurso + verbo
+- 5 endpoints: GET, GET/{id}, POST, PUT/{id}, DELETE/{id}
+- @RequestBody lê JSON | @PathVariable lê o id da URL
+- Content-Type: application/json no Thunder (senão 415)
+- PUT usa NÚMERO na URL (/conteudos/8), nunca /conteudo (senão 400)
+
+DIA 2 — Banco + camadas
+- Supabase (PostgreSQL) + JPA de volta no pom.xml
+- Camadas: model → repository → service → controller
+- Endpoints passam a gravar/ler de verdade no banco
+- Status HTTP: 201 criado, 200 ok, 204 sem corpo, 404 não achou
+
+DIA 3 — Vídeo + front + fechamento
+- Entidade Video ligada ao Conteudo (@ManyToOne)
+- Front do StreamVerse consome a API
+- @CrossOrigin libera o front (CORS)
+- Publicar no GitHub (sem subir o .env)

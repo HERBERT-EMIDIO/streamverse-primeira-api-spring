@@ -1,26 +1,109 @@
-### Listar conteúdos
-GET http://localhost:8080/conteudos
+# StreamVerse: requisições do Dia 2
+# Com a aplicação rodando, clique em "Send Request" em cima de cada chamada.
+# O link do YouTube ainda está marcado: troque pelo link de um vídeo de verdade.
 
-### Buscar por id
-GET http://localhost:8080/conteudos/105
+@url = http://localhost:8080
 
-### Cadastrar conteúdo
-POST http://localhost:8080/conteudos
+### 1. Listar os conteúdos
+GET {{url}}/conteudos
+
+### 2. Criar um conteúdo
+POST {{url}}/conteudos
 Content-Type: application/json
 
 {
-    "id": 1,
-    "titulo": "Vingadores"
+  "titulo": "Minha Série de Teste",
+  "descricao": "Uma série inventada para testar a API.",
+  "tipo": "SERIE",
+  "genero": "Aventura",
+  "urlCapa": "",
+  "urlBanner": ""
 }
 
-### Atualizar conteúdo
-PUT http://localhost:8080/conteudos/50
+### 3. Buscar um conteúdo pelo id
+GET {{url}}/conteudos/1
+
+### 4. Atualizar um conteúdo
+PUT {{url}}/conteudos/1
 Content-Type: application/json
 
 {
-    "id": 1,
-    "titulo": "Vingadores - A origem"
+  "titulo": "Minha Série de Teste (editada)",
+  "descricao": "A descrição mudou.",
+  "tipo": "SERIE",
+  "genero": "Aventura",
+  "urlCapa": "",
+  "urlBanner": ""
 }
 
-### Excluir conteúdo
-DELETE http://localhost:8080/conteudos/1
+### 5. Criar um vídeo no conteúdo 1 (temporada 1, episódio 2)
+POST {{url}}/conteudos/1/videos
+Content-Type: application/json
+
+{
+  "titulo": "Episódio 2",
+  "temporada": 1,
+  "numero": 2,
+  "urlYoutube": "COLE_AQUI_O_LINK_DO_YOUTUBE",
+  "fimAberturaSegundos": 30
+}
+
+### 6. Criar outro vídeo (temporada 1, episódio 1), de propósito fora de ordem
+POST {{url}}/conteudos/1/videos
+Content-Type: application/json
+
+{
+  "titulo": "Episódio 1",
+  "temporada": 1,
+  "numero": 1,
+  "urlYoutube": "COLE_AQUI_O_LINK_DO_YOUTUBE",
+  "fimAberturaSegundos": 30
+}
+
+### 7. Listar os vídeos do conteúdo 1 (vem em ordem de temporada e número)
+GET {{url}}/conteudos/1/videos
+
+### 8. Atualizar um vídeo
+PUT {{url}}/videos/1
+Content-Type: application/json
+
+{
+  "titulo": "Episódio 2 (editado)",
+  "temporada": 1,
+  "numero": 2,
+  "urlYoutube": "COLE_AQUI_O_LINK_DO_YOUTUBE",
+  "fimAberturaSegundos": 45
+}
+
+### 9. Salvar onde parou (125 segundos)
+PUT {{url}}/videos/1/progresso
+Content-Type: application/json
+
+{
+  "segundosAssistidos": 125
+}
+
+### 10. Criar outro conteúdo, de outro gênero
+POST {{url}}/conteudos
+Content-Type: application/json
+
+{
+  "titulo": "Meu Filme de Teste",
+  "descricao": "Um filme inventado para testar o filtro.",
+  "tipo": "FILME",
+  "genero": "Comédia",
+  "urlCapa": "",
+  "urlBanner": ""
+}
+
+### 11. Listar só os conteúdos de um gênero
+GET {{url}}/conteudos?genero=Aventura
+
+### 12. Excluir um vídeo
+DELETE {{url}}/videos/2
+
+### 13. Excluir um conteúdo (os vídeos dele são excluídos junto)
+DELETE {{url}}/conteudos/1
+
+### Extra: buscar um id que não existe (a resposta é 404)
+GET {{url}}/conteudos/99

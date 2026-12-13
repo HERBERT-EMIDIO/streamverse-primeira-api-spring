@@ -1,46 +1,30 @@
 # StreamVerse — Primeira API Spring
 
-Estudos da **Academia dos Devs**: construção da primeira API REST com Spring Boot.
+Projeto do evento **Academia dos Devs** (3 dias): API + banco + front.
 
-## O que tem neste repositório
+## Pastas
 
-| Pasta | Conteúdo |
-|-------|----------|
-| `streamverse/` | Projeto Spring Boot (endpoints de `/conteudos`) |
-| `cursor/` | Caderno de estudos (conceitos, código explicado, Git, exercícios) |
-
-## Tecnologias
-
-- Java 17  
-- Spring Boot (Web MVC)  
-- Maven Wrapper  
+| Pasta | O que é |
+|-------|---------|
+| `streamverse/` | API Spring Boot |
+| `streamverse-frontend/` | Site (catálogo / player / admin) |
+| `cursor/` | Caderno de estudos + mapa do curso |
 
 ## Como rodar
 
+### API
 ```powershell
 cd streamverse
 .\mvnw spring-boot:run
 ```
+→ `http://localhost:8080`
 
-API em: `http://localhost:8080`
+### Front
+Abra `streamverse-frontend/index.html` com **Live Server**.
 
-Testes: abra `streamverse/requisicoes.http` (REST Client) ou use Thunder Client / Postman.
+Guia completo: [`cursor/MAPA-DO-CURSO/04-como-rodar.md`](cursor/MAPA-DO-CURSO/04-como-rodar.md)
 
-## Endpoints (Dia 1)
+## Estudos
 
-| Método | URL | Ação |
-|--------|-----|------|
-| GET | `/conteudos` | Listar |
-| GET | `/conteudos/{id}` | Buscar por id |
-| POST | `/conteudos` | Cadastrar |
-| PUT | `/conteudos/{id}` | Atualizar |
-| DELETE | `/conteudos/{id}` | Excluir |
-
-## Material de estudo
-
-Comece por [`cursor/README.md`](cursor/README.md).  
-Git/GitHub: [`cursor/06-git/README.md`](cursor/06-git/README.md).
-
-## Autor
-
-Herbert Emidio — estudos e prática de API com Spring.
+- Mapa mental: [`cursor/MAPA-DO-CURSO/`](cursor/MAPA-DO-CURSO/)
+- Dia a dia: `cursor/DIA-01` · `DIA-02` · `DIA-03`
